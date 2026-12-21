@@ -14,7 +14,7 @@ date-range: 2008-2022
 role: Scholar
 field: Financial Academic Awards
 description: |
-  <span style="color:#CC3333">\> __$105K__</span> earned in personal academic financial awards exclusive of graduate assistantships:
+  <span style="color:#CC3333">\> __$109K__</span> earned in personal academic financial awards exclusive of graduate assistantships:
     -  OSU College of Engineering Dean's Award, 2022  -  <u>$3,573</u>
     -  ARCS Foundation Scholar, 2020  -  <u>$18,000</u>
     -  OSU Provost Distinguished Graduate Scholar, 2020  -  <u>$7,500</u>
