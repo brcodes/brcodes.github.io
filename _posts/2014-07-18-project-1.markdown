@@ -2,8 +2,8 @@
 layout: default
 grid-position: 1
 date: 2014-07-18
-card-title: 'Computational<br>Bioengineering'
-modal-title: Computational Bioengineering in Python (Ph.D)
+card-title: 'Computational<br>Modeling'
+modal-title: Computational Modeling in Python (Ph.D)
 modal-img: /img/port_1_inner1_trainevalschematic.png
 thumbnail-img: /img/port_1_thumb_scipub.png
 thumb-position: 46% center

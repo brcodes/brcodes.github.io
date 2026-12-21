@@ -2,8 +2,8 @@
 layout: default
 grid-position: 4
 date: 2014-07-15
-modal-title: Biochemical Engineering (M.S.)
-card-title: Biochemical<br>Engineering
+modal-title: Biological Engineering (M.S.)
+card-title: Biological<br>Engineering
 modal-img: /img/port_2_inner_characterizing_norm.png
 thumbnail-img: /img/port_2_thumb_scipub.png
 thumb-fill: '#f3f3f3'

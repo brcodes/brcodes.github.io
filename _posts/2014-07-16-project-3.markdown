@@ -22,7 +22,7 @@ field: Liberal Arts, Biochemistry, Chemistry, Bioengineering, Programming & Data
 description: |
   __Ph.D. Bioengineering (Biological Data Sciences Minor)__. *<span style="color:orange">Oregon State University</span>*, 2020-2025; GPA 3.95
     - Computational modeling, data science & machine learning in biology
-    - *Course sample*: Data Science Tools & Programming, Modern Statistical Methods for Large & Complex Datasets, Applied Machine Learning, Command Line Data Analysis (UNIX/Bash) (Languages: Python, Bash, R) 
+    - *Course sample*: Data Science Tools & Programming, Modern Statistical Methods for Large & Complex Datasets, Applied Machine Learning, Command Line Data Analysis (UNIX/Bash) (Languages: Python, Bash, R, SQL) 
   
   __M.S. Chemistry (Ph.D. Candidacy)__. *<span style="color:green">Colorado State University</span>*, 2013-2016; GPA 3.52
     - Study and development of macromolecular tools to control cellular biochemistry and treat human disease
